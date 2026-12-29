@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Action button planner for iPhone | iphoneshortcuts</title>
+<meta name="description" content="Pick what you do often and when you do it. Get ranked ideas for the iPhone Action button, with steps to set each one up.">
+<link rel="canonical" href="https://iphoneshortcuts.github.io/">
+<meta property="og:title" content="Action button planner for iPhone">
+<meta property="og:description" content="Ranked ideas for what to put on the Action button, with setup steps.">
+<meta property="og:url" content="https://iphoneshortcuts.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='9' y='2' width='18' height='28' rx='4' fill='%23262b31'/%3E%3Crect x='4' y='8' width='5' height='7' rx='1' fill='%23ff7a1a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<form id="form">
+  <h1>What should your Action button do?</h1>
+  <fieldset><legend>Pick the things you do often</legend><div id="tasks" class="tasks"></div></fieldset>
+  <div id="topbox" class="top" hidden><label for="top">Which one do you do most?</label><select id="top"></select></div>
+  <fieldset><legend>When you press it, are you often</legend><div class="tasks">
+    <label><input type="checkbox" id="oneHand"> <span>Using one hand</span></label>
+    <label><input type="checkbox" id="gloves"> <span>Wearing gloves</span></label>
+    <label><input type="checkbox" id="driving"> <span>Driving</span></label></div></fieldset>
+  <fieldset><legend>Your phone and you</legend><div class="tasks">
+    <label><input type="checkbox" id="shortcuts" checked> <span>I'm happy to build a shortcut</span></label>
+    <label><input type="checkbox" id="intelligence"> <span>My iPhone has Apple Intelligence</span></label></div></fieldset>
+  <button type="button" id="reset">Clear answers</button>
+</form>
+<section class="phone" aria-labelledby="rh">
+  <div class="press" aria-hidden="true"></div>
+  <div class="slab">
+    <h2 id="rh">Best fit</h2>
+    <p id="status" role="status"></p>
+    <div id="best"></div>
+    <div id="rest"></div>
+  </div>
+</section>
+<section class="about"><h2>How the ranking works</h2>
+<p>Each idea scores points for matching your jobs, with extra for the one you do most. Ideas that need screen taps lose points if you use one hand or wear gloves. Ideas that need your eyes drop down if you drive. The tap counts are estimates.</p>
+<p>The Action button is on some iPhone models only. If Settings shows an Action Button page, yours has one. The built-in choices come from <a href="https://support.apple.com/en-md/guide/iphone/iphe89d61d66/18/ios">Apple's iPhone User Guide for iOS 18</a>, and the examples under Controls from <a href="https://macrumors.com/2025/02/28/iphone-16e-action-button-everything-it-can-do">MacRumors</a>. Names and menus can differ on your version.</p>
+<p>If you drive, set the button up before you leave and follow your local law on using a phone.</p></section>
+</main>
+<footer><p>Independent project, not affiliated with Apple. iPhone and Shortcuts are Apple trademarks. Your answers stay in this browser.</p><p>Open source under MIT. <a href="https://github.com/iphoneshortcuts/iphoneshortcuts.github.io">Code and issues on GitHub</a></p></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
