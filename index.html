@@ -11,8 +11,16 @@
 <meta property="og:url" content="https://iphoneshortcuts.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='9' y='2' width='18' height='28' rx='4' fill='%23262b31'/%3E%3Crect x='4' y='8' width='5' height='7' rx='1' fill='%23ff7a1a'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
 </head>
 <body>
+<!-- guide:bar -->
+<div class="gd-bar" role="navigation" aria-label="About this site">
+<p><strong>iphoneshortcuts</strong> <span>Find a good job for your iPhone’s Action button.</span></p>
+<div><button type="button" data-goto="gd-what">What it is</button><button type="button" data-goto="gd-how">How it works</button><button type="button" data-goto="gd-examples">Examples</button><button type="button" data-goto="gd-questions">Questions</button><a href="https://github.com/iphoneshortcuts/iphoneshortcuts.github.io">GitHub</a></div>
+</div>
+<!-- /guide:bar -->
 <main>
 <form id="form">
   <h1>What should your Action button do?</h1>
@@ -41,6 +49,35 @@
 <p>The Action button is on some iPhone models only. If Settings shows an Action Button page, yours has one. The built-in choices come from <a href="https://support.apple.com/en-md/guide/iphone/iphe89d61d66/18/ios">Apple's iPhone User Guide for iOS 18</a>, and the examples under Controls from <a href="https://macrumors.com/2025/02/28/iphone-16e-action-button-everything-it-can-do">MacRumors</a>. Names and menus can differ on your version.</p>
 <p>If you drive, set the button up before you leave and follow your local law on using a phone.</p></section>
 </main>
+<!-- guide -->
+<div class="gd" role="region" aria-label="Guide">
+<div class="gd-sec" id="gd-what" tabindex="-1"><h2>What is the Action button?</h2><div>
+<p class="gd-lead">Some iPhones have a button above the volume keys that does one job when you press and hold it. It starts out switching between ring and silent, but you can give it something else: the camera, the flashlight, a voice memo or a shortcut you build yourself.</p>
+<p>The hard part is choosing, since there is only one button. Tell this page what you do often and how you hold your phone. It ranks the options, says why each one fits and lists the steps to set it up.</p>
+<h3>Who it’s for</h3>
+<ul><li>Owners of an iPhone with an Action button</li><li>People who never changed it from silent mode</li><li>Anyone setting up a phone for a parent or friend</li></ul></div></div>
+<div class="gd-sec" id="gd-how" tabindex="-1"><h2>How it works</h2>
+<ol><li><h3>Pick what you do often</h3><p>Choose a few jobs, then the one you do most.</p></li>
+<li><h3>Say how you use it</h3><p>One hand, gloves and driving change what works well.</p></li>
+<li><h3>Read the best fit</h3><p>You see the reasons, plus two or three other ideas.</p></li>
+<li><h3>Set it up</h3><p>Follow the steps on your phone, or copy them as text.</p></li></ol></div>
+<div class="gd-sec" id="gd-examples" tabindex="-1"><h2>Examples</h2><div class="gd-exs">
+<div class="gd-ex"><h3>Lots of small reminders</h3><p class="gd-l">You enter</p><pre tabindex="0">Add a reminder (most often)
+Use the flashlight</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">Best fit: Speak a reminder
+Next: Flashlight, or a menu of both</pre><p>Speaking comes first because it is your main job and needs no taps after the press.</p></div>
+<div class="gd-ex"><h3>No building, please</h3><p class="gd-l">You enter</p><pre tabindex="0">Take a photo (most often)
+Switch between ring and silent
+“Happy to build a shortcut” unticked</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">Best fit: Camera
+Next: Silent Mode, then Focus</pre><p>All three are built in, so you only pick them in Settings.</p></div></div></div>
+<div class="gd-sec" id="gd-questions" tabindex="-1"><h2>Questions</h2><div>
+<h3>Does my iPhone have one?</h3>
+<p>Open Settings and look for “Action Button”. If the page is there, your phone has it.</p>
+<h3>Can one button do several things?</h3>
+<p>Yes. A shortcut can show a menu when you press the button. It costs one extra tap, so it suits people without one clear favorite.</p>
+<h3>Have the steps been tested?</h3>
+<p>Not on a device yet, and names can differ between iOS versions. If a step is different on your phone, please open an issue on GitHub.</p></div></div>
+</div>
+<!-- /guide -->
 <footer><p>Independent project, not affiliated with Apple. iPhone and Shortcuts are Apple trademarks. Your answers stay in this browser.</p><p>Open source under MIT. <a href="https://github.com/iphoneshortcuts/iphoneshortcuts.github.io">Code and issues on GitHub</a></p></footer>
 <script type="module" src="app.js"></script>
 </body>
